@@ -1,0 +1,53 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "maLoai": "L001",
+      "tenLoai": "Điện thoại"
+    },
+    {
+      "id": "2",
+      "maLoai": "L002",
+      "tenLoai": "Laptop"
+    },
+    {
+      "id": "3",
+      "maLoai": "L003",
+      "tenLoai": "Phụ kiện"
+    }
+  ],
+  "products": [
+    {
+      "id": "2",
+      "maSanPham": "SP002",
+      "tenSanPham": "MacBook Air M3",
+      "ngayNhap": "2025-09-10",
+      "soLuong": 15,
+      "loaiSanPhamId": 2
+    },
+    {
+      "id": "3",
+      "maSanPham": "SP003",
+      "tenSanPham": "Tai nghe AirPods Pro 2",
+      "ngayNhap": "2025-08-20",
+      "soLuong": 30,
+      "loaiSanPhamId": 3
+    },
+    {
+      "id": "4",
+      "maSanPham": "SP004",
+      "tenSanPham": "Samsung Galaxy S24",
+      "ngayNhap": "2025-10-30",
+      "soLuong": 25,
+      "loaiSanPhamId": 1
+    },
+    {
+      "id": "5",
+      "maSanPham": "SP005",
+      "tenSanPham": "Asus ZenBook 14 OLED",
+      "ngayNhap": "2025-11-01",
+      "soLuong": 10,
+      "loaiSanPhamId": 2
+    }
+  ]
+}
